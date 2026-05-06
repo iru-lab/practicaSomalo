@@ -100,6 +100,14 @@ li {
   background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
 }
 
+.hero-logo {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
 .hero-content {
   max-width: 600px;
 }
